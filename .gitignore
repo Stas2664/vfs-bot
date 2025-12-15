@@ -17,6 +17,7 @@ venv/
 # Браузер
 vfs_browser_data/
 chrome_data/
+browser_data/
 
 # Логи и скриншоты
 *.log
