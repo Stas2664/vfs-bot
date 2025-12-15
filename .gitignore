@@ -1,0 +1,30 @@
+# Не пушить конфиг с паролями
+config.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Виртуальное окружение
+venv/
+.env
+
+# Браузер
+vfs_browser_data/
+chrome_data/
+
+# Логи и скриншоты
+*.log
+*.png
+vfs_result.png
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
